@@ -1,0 +1,6 @@
+global:
+  css:
+    theme:
+      # Gudea (text) and Josefin Slab (site name), as on D7 (fontyourface).
+      'https://fonts.googleapis.com/css2?family=Gudea&family=Josefin+Slab&display=swap': { type: external }
+      css/varietytrials.css: {}

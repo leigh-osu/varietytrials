@@ -1,0 +1,33 @@
+{#
+/**
+ * @file
+ * Page layout: search, branding, menu, content + sidebar, footer.
+ *
+ * The D7 theme laid these out on Omega's 12-column 960 grid; the same
+ * columns are a CSS grid here (see css/varietytrials.css).
+ */
+#}
+<div class="page" id="page">
+  <header class="section-header" role="banner">
+    <div class="vt-container">
+      {% if page.user_second %}<div class="region-user-second">{{ page.user_second }}</div>{% endif %}
+      <div class="region-branding">{{ page.branding }}</div>
+      <div class="region-menu">{{ page.menu }}</div>
+    </div>
+  </header>
+
+  <main class="section-content" role="main">
+    <a id="main-content" tabindex="-1"></a>
+    <div class="vt-container zone-content">
+      <div class="region-content"><div class="region-content-inner">{{ page.content }}</div></div>
+      {% if page.sidebar_second %}<aside class="region-sidebar-second">{{ page.sidebar_second }}</aside>{% endif %}
+    </div>
+  </main>
+
+  <footer class="section-footer" role="contentinfo">
+    <div class="vt-container">
+      <div class="region-footer-first">{{ page.footer_first }}</div>
+      <div class="region-footer-second">{{ page.footer_second }}</div>
+    </div>
+  </footer>
+</div>

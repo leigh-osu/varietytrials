@@ -1,0 +1,16 @@
+{#
+/**
+ * @file
+ * Node: fields only. The title is the page title block; D7 showed no
+ * author/date line on any type.
+ */
+#}
+{% set classes = ['node', 'node--type-' ~ node.bundle|clean_class, 'node--view-mode-' ~ view_mode|clean_class, not node.isPublished() ? 'node--unpublished'] %}
+<article{{ attributes.addClass(classes) }}>
+  {{ title_prefix }}
+  {% if label and not page %}
+    <h2{{ title_attributes }}><a href="{{ url }}" rel="bookmark">{{ label }}</a></h2>
+  {% endif %}
+  {{ title_suffix }}
+  <div{{ content_attributes.addClass('node__content') }}>{{ content }}</div>
+</article>

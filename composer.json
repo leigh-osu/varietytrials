@@ -1,0 +1,9 @@
+{
+    "name": "leigh-osu/varietytrials",
+    "description": "Theme for Organic Variety Trial Reports (varietytrials.eorganic.info), carried over from the D7 Omega subtheme 'variety'.",
+    "type": "drupal-custom-theme",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "drupal/core": "^10 || ^11"
+    }
+}

@@ -1,0 +1,13 @@
+{#
+/**
+ * @file
+ * Menu block as a labelled navigation landmark.
+ */
+#}
+{% set heading_id = attributes.id ~ '-menu'|clean_id %}
+<nav role="navigation" aria-labelledby="{{ heading_id }}"{{ attributes.addClass('block', 'block-menu', 'navigation', 'menu--' ~ derivative_plugin_id|clean_class)|without('role', 'aria-labelledby') }}>
+  {{ title_prefix }}
+  <h2{{ title_attributes.addClass('visually-hidden').setAttribute('id', heading_id) }}>{{ configuration.label }}</h2>
+  {{ title_suffix }}
+  {{ content }}
+</nav>
